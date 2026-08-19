@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+htmlcov/
+
+# Environment and secrets
+.env
+.env.*
+.envrc
+*.pem
+*.key
+*.crt
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local runtime artifacts
+logs/
+models/
+*.log
+*.joblib
+*.pkl
+*.pickle
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Project-specific generated artifacts
+notebooks/.ipynb_checkpoints/
+
+# Keep the canonical aircraft dataset tracked, but ignore local derived files
+# (add patterns here if you later generate additional local data folders)
